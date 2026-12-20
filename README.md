@@ -1,3 +1,5 @@
+> **Archived.** This project is now part of [LLM-Routing-Guards-And-Calibration-Pipeline](https://github.com/rishika1099/LLM-Routing-Guards-And-Calibration-Pipeline), where it is developed further. Its code, results and history are in [`sources/Prompt-Injection-Defense-Benchmark`](https://github.com/rishika1099/LLM-Routing-Guards-And-Calibration-Pipeline/tree/main/sources/Prompt-Injection-Defense-Benchmark).
+
 # The Injection Sandbox
 
 Do architectural choices actually reduce prompt-injection susceptibility? This is a
